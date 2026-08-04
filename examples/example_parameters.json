@@ -1,0 +1,14 @@
+{
+  "input_labelmap": "examples/example_instance_map.tif",
+  "voxel_size_zyx": [1.0, 1.0, 1.0],
+  "reference_direction_zyx": [1.0, 0.0, 0.0],
+  "mode": "known-reference",
+  "thresholds_deg": [5, 10, 15, 20],
+  "n_slabs": 10,
+  "min_voxels": 200,
+  "min_projected_length_um": 5.0,
+  "min_voxels_per_slab": 5,
+  "audit_mode": "filter",
+  "notes": "Example settings for the bundled synthetic instance map. Axis order is ZYX."
+}
+

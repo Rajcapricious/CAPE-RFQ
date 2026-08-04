@@ -1,0 +1,111 @@
+dataset,fiber_id,case,geometry_type,cross_section,true_angle_deg_to_Z,expected_behavior,voxel_count,direction_Z,direction_Y,direction_X
+A_majority_Z_controlled_angles,1,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,2,solid_aligned_0deg,straight,solid circular,0,aligned,3520,1.0,0.0,0.0
+A_majority_Z_controlled_angles,3,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,4,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,5,solid_aligned_0deg,straight,solid circular,0,aligned,3608,1.0,0.0,0.0
+A_majority_Z_controlled_angles,6,solid_aligned_0deg,straight,solid circular,0,aligned,3434,1.0,0.0,0.0
+A_majority_Z_controlled_angles,7,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,8,solid_aligned_0deg,straight,solid circular,0,aligned,3521,1.0,0.0,0.0
+A_majority_Z_controlled_angles,9,solid_aligned_0deg,straight,solid circular,0,aligned,3257,1.0,0.0,0.0
+A_majority_Z_controlled_angles,10,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,11,solid_aligned_0deg,straight,solid circular,0,aligned,3256,1.0,0.0,0.0
+A_majority_Z_controlled_angles,12,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,13,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,14,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,15,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,16,solid_aligned_0deg,straight,solid circular,0,aligned,3256,1.0,0.0,0.0
+A_majority_Z_controlled_angles,17,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,18,solid_aligned_0deg,straight,solid circular,0,aligned,3168,1.0,0.0,0.0
+A_majority_Z_controlled_angles,19,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,20,solid_aligned_0deg,straight,solid circular,0,aligned,3256,1.0,0.0,0.0
+A_majority_Z_controlled_angles,21,solid_aligned_0deg,straight,solid circular,0,aligned,3520,1.0,0.0,0.0
+A_majority_Z_controlled_angles,22,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,23,solid_aligned_0deg,straight,solid circular,0,aligned,3256,1.0,0.0,0.0
+A_majority_Z_controlled_angles,24,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,25,solid_aligned_0deg,straight,solid circular,0,aligned,3521,1.0,0.0,0.0
+A_majority_Z_controlled_angles,26,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,27,solid_aligned_0deg,straight,solid circular,0,aligned,3520,1.0,0.0,0.0
+A_majority_Z_controlled_angles,28,solid_aligned_0deg,straight,solid circular,0,aligned,3257,1.0,0.0,0.0
+A_majority_Z_controlled_angles,29,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,30,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,31,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,32,solid_aligned_0deg,straight,solid circular,0,aligned,3344,1.0,0.0,0.0
+A_majority_Z_controlled_angles,33,solid_aligned_0deg,straight,solid circular,0,aligned,3168,1.0,0.0,0.0
+A_majority_Z_controlled_angles,34,solid_aligned_0deg,straight,solid circular,0,aligned,3433,1.0,0.0,0.0
+A_majority_Z_controlled_angles,35,solid_aligned_0deg,straight,solid circular,0,aligned,3256,1.0,0.0,0.0
+A_majority_Z_controlled_angles,36,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,37,solid_aligned_0deg,straight,solid circular,0,aligned,3344,1.0,0.0,0.0
+A_majority_Z_controlled_angles,38,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,39,solid_aligned_0deg,straight,solid circular,0,aligned,3432,1.0,0.0,0.0
+A_majority_Z_controlled_angles,40,solid_aligned_0deg,straight,solid circular,0,aligned,3608,1.0,0.0,0.0
+A_majority_Z_controlled_angles,41,solid_aligned_0deg,straight,solid circular,0,aligned,3345,1.0,0.0,0.0
+A_majority_Z_controlled_angles,42,solid_aligned_0deg,straight,solid circular,0,aligned,3520,1.0,0.0,0.0
+A_majority_Z_controlled_angles,43,solid_mild_5deg,straight,solid circular,5,aligned,3383,0.9961946980917455,-0.052449276936031214,-0.06960744818468403
+A_majority_Z_controlled_angles,44,solid_mild_5deg,straight,solid circular,5,aligned,3394,0.9961946980917455,0.023301410794471913,-0.08398313967031262
+A_majority_Z_controlled_angles,45,solid_mild_5deg,straight,solid circular,5,aligned,3394,0.9961946980917455,-0.08696140392272295,-0.005817020000395
+A_majority_Z_controlled_angles,46,solid_mild_5deg,straight,solid circular,5,aligned,3394,0.9961946980917455,0.020405522399148696,-0.08473333552689762
+A_majority_Z_controlled_angles,47,solid_mild_5deg,straight,solid circular,5,aligned,3301,0.9961946980917455,-0.002037444770607666,0.08713192476183854
+A_majority_Z_controlled_angles,48,solid_mild_5deg,straight,solid circular,5,aligned,3376,0.9961946980917455,-0.08129376853824043,0.031423664502202166
+A_majority_Z_controlled_angles,49,solid_mild_5deg,straight,solid circular,5,aligned,3369,0.9961946980917455,-0.07702630952896242,-0.04078076917180993
+A_majority_Z_controlled_angles,50,solid_mild_5deg,straight,solid circular,5,aligned,3399,0.9961946980917455,0.08397698196040564,0.02332359309192463
+A_majority_Z_controlled_angles,51,solid_mild_5deg,straight,solid circular,5,aligned,3397,0.9961946980917455,0.08632210836388521,0.01202568507444086
+A_majority_Z_controlled_angles,52,solid_mild_5deg,straight,solid circular,5,aligned,3365,0.9961946980917455,0.01658292731738988,0.08556360216518548
+A_majority_Z_controlled_angles,53,solid_mild_5deg,straight,solid circular,5,aligned,3334,0.9961946980917455,0.08705313458201754,0.004227913591963741
+A_majority_Z_controlled_angles,54,solid_mild_5deg,straight,solid circular,5,aligned,3385,0.9961946980917455,-0.02032305010080269,0.08475315409172825
+A_majority_Z_controlled_angles,55,solid_mild_5deg,straight,solid circular,5,aligned,3344,0.9961946980917455,0.03816950721810669,0.0783531250980002
+A_majority_Z_controlled_angles,56,solid_mild_5deg,straight,solid circular,5,aligned,3399,0.9961946980917455,0.07605986520931556,-0.0425560853255644
+A_majority_Z_controlled_angles,57,solid_mild_5deg,straight,solid circular,5,aligned,3396,0.9961946980917455,-0.05271093563091679,0.06940951490112372
+A_majority_Z_controlled_angles,58,solid_mild_5deg,straight,solid circular,5,aligned,3383,0.9961946980917455,0.038923277441097484,0.07798142065350773
+A_majority_Z_controlled_angles,59,solid_mild_5deg,straight,solid circular,5,aligned,3377,0.9961946980917455,-0.08691095798195406,-0.006527547514571328
+A_majority_Z_controlled_angles,60,solid_mild_5deg,straight,solid circular,5,aligned,3398,0.9961946980917455,0.08455676760299674,-0.021125258493773957
+A_majority_Z_controlled_angles,61,solid_mild_10deg,straight,solid circular,10,aligned,3387,0.984807753012208,-0.033833810055245966,-0.17032017761906937
+A_majority_Z_controlled_angles,62,solid_mild_10deg,straight,solid circular,10,aligned,3391,0.984807753012208,-0.08966979008222623,0.14870446648858696
+A_majority_Z_controlled_angles,63,solid_mild_10deg,straight,solid circular,10,aligned,3388,0.984807753012208,-0.17096266677105618,-0.030421311240224513
+A_majority_Z_controlled_angles,64,solid_mild_10deg,straight,solid circular,10,aligned,3390,0.984807753012208,-0.1735835683098049,-0.004736498694298488
+A_majority_Z_controlled_angles,65,solid_mild_10deg,straight,solid circular,10,aligned,3384,0.984807753012208,-0.12943806490520418,0.11575610981992247
+A_majority_Z_controlled_angles,66,solid_mild_10deg,straight,solid circular,10,aligned,3409,0.984807753012208,0.0764407136298333,-0.1559182699583587
+A_majority_Z_controlled_angles,67,solid_mild_10deg,straight,solid circular,10,aligned,3354,0.984807753012208,-0.17363542419195307,0.002104536225945413
+A_majority_Z_controlled_angles,68,solid_mild_10deg,straight,solid circular,10,aligned,3388,0.984807753012208,-0.06753623110798398,0.1599767079758012
+A_majority_Z_controlled_angles,69,solid_mild_10deg,straight,solid circular,10,aligned,3387,0.984807753012208,0.07188498520937206,-0.15807035936093194
+A_majority_Z_controlled_angles,70,solid_mild_10deg,straight,solid circular,10,aligned,3388,0.984807753012208,0.1631117551034623,-0.059567146600403326
+A_majority_Z_controlled_angles,71,solid_mild_10deg,straight,solid circular,10,aligned,3358,0.984807753012208,-0.002294265025237354,-0.17363302092355523
+A_majority_Z_controlled_angles,72,solid_mild_10deg,straight,solid circular,10,aligned,3390,0.984807753012208,0.0725656231016544,-0.15775905663674095
+A_majority_Z_controlled_angles,73,solid_mild_10deg,straight,solid circular,10,aligned,3382,0.984807753012208,0.12789765648048154,-0.11745586010858095
+A_majority_Z_controlled_angles,74,solid_mild_10deg,straight,solid circular,10,aligned,3381,0.984807753012208,0.1521832645051719,-0.08362980097784935
+A_majority_Z_controlled_angles,75,solid_rogue_20deg,straight,solid circular,20,rogue,3384,0.9396926207859084,0.11150031167017799,-0.32333490213393934
+A_majority_Z_controlled_angles,76,solid_rogue_20deg,straight,solid circular,20,rogue,3374,0.9396926207859084,-0.23801078647267152,-0.2456188998492814
+A_majority_Z_controlled_angles,77,solid_rogue_20deg,straight,solid circular,20,rogue,3394,0.9396926207859084,0.15329516193255716,0.3057423290429084
+A_majority_Z_controlled_angles,78,solid_rogue_20deg,straight,solid circular,20,rogue,3385,0.9396926207859084,-0.3417970166118568,-0.01235224172954168
+A_majority_Z_controlled_angles,79,solid_rogue_20deg,straight,solid circular,20,rogue,3381,0.9396926207859084,-0.20906022726741041,-0.2706872730946353
+A_majority_Z_controlled_angles,80,solid_rogue_20deg,straight,solid circular,20,rogue,3405,0.9396926207859084,-0.3071862249226874,-0.15038085535818413
+A_majority_Z_controlled_angles,81,solid_rogue_20deg,straight,solid circular,20,rogue,3384,0.9396926207859084,0.34186416516936724,0.010328166030934635
+A_majority_Z_controlled_angles,82,solid_rogue_20deg,straight,solid circular,20,rogue,3394,0.9396926207859084,0.2147972500914739,0.2661576972278874
+A_majority_Z_controlled_angles,83,solid_rogue_30deg,straight,solid circular,30,rogue,3387,0.8660254037844387,-0.33330253410856137,0.37270554162342584
+A_majority_Z_controlled_angles,84,solid_rogue_30deg,straight,solid circular,30,rogue,3363,0.8660254037844387,0.2230432147141878,0.4474949434015547
+A_majority_Z_controlled_angles,85,solid_rogue_30deg,straight,solid circular,30,rogue,3395,0.8660254037844387,0.47725788239043354,-0.14908022570481655
+A_majority_Z_controlled_angles,86,solid_rogue_30deg,straight,solid circular,30,rogue,3343,0.8660254037844387,0.35461915288427265,-0.3524844059070426
+A_majority_Z_controlled_angles,87,solid_rogue_30deg,straight,solid circular,30,rogue,3390,0.8660254037844387,0.02903621817141602,0.499156186012256
+A_majority_Z_controlled_angles,88,solid_severe_45deg,straight,solid circular,45,rogue,3387,0.7071067811865476,0.17149654408692624,0.6859948508307048
+A_majority_Z_controlled_angles,89,solid_severe_45deg,straight,solid circular,45,rogue,3385,0.7071067811865476,-0.6272360385626119,-0.32645819323196895
+A_majority_Z_controlled_angles,90,solid_severe_45deg,straight,solid circular,45,rogue,3389,0.7071067811865476,-0.6432964511744504,-0.2935467184390891
+A_majority_Z_controlled_angles,91,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4664,1.0,0.0,0.0
+A_majority_Z_controlled_angles,92,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4136,1.0,0.0,0.0
+A_majority_Z_controlled_angles,93,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4312,1.0,0.0,0.0
+A_majority_Z_controlled_angles,94,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4313,1.0,0.0,0.0
+A_majority_Z_controlled_angles,95,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4488,1.0,0.0,0.0
+A_majority_Z_controlled_angles,96,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4488,1.0,0.0,0.0
+A_majority_Z_controlled_angles,97,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4576,1.0,0.0,0.0
+A_majority_Z_controlled_angles,98,lumen_aligned_0deg,straight,hollow circular lumen,0,aligned,4665,1.0,0.0,0.0
+A_majority_Z_controlled_angles,99,elliptical_mild_10deg,straight,elliptical,10,aligned,4640,0.984807753012208,0.17115590634944905,0.02931459241989274
+A_majority_Z_controlled_angles,100,elliptical_mild_10deg,straight,elliptical,10,aligned,4641,0.984807753012208,0.04188825444577817,0.16852021761952346
+A_majority_Z_controlled_angles,101,elliptical_mild_10deg,straight,elliptical,10,aligned,4652,0.984807753012208,-0.11973251118806694,0.12576889667817406
+A_majority_Z_controlled_angles,102,elliptical_mild_10deg,straight,elliptical,10,aligned,4628,0.984807753012208,0.12565916450452358,-0.11984766991089514
+A_majority_Z_controlled_angles,103,elliptical_mild_10deg,straight,elliptical,10,aligned,4652,0.984807753012208,-0.06949374686562661,0.1591361327719824
+A_majority_Z_controlled_angles,104,elliptical_mild_10deg,straight,elliptical,10,aligned,4655,0.984807753012208,-0.02171965792861558,0.17228449165989876
+A_majority_Z_controlled_angles,105,elliptical_mild_10deg,straight,elliptical,10,aligned,4633,0.984807753012208,0.14315749593825558,-0.0982833707385646
+A_majority_Z_controlled_angles,106,hollow_elliptical_mild_10deg,straight,hollow elliptical lumen,10,aligned,4298,0.984807753012208,0.07260586478430388,0.1577405401473229
+A_majority_Z_controlled_angles,107,hollow_elliptical_mild_10deg,straight,hollow elliptical lumen,10,aligned,4292,0.984807753012208,-0.10001070228939259,0.1419561518026897
+A_majority_Z_controlled_angles,108,hollow_elliptical_mild_10deg,straight,hollow elliptical lumen,10,aligned,4290,0.984807753012208,-0.0839812769656029,0.15198958755872882
+A_majority_Z_controlled_angles,109,hollow_elliptical_mild_10deg,straight,hollow elliptical lumen,10,aligned,4310,0.984807753012208,0.07527436539383628,0.15648469420873412
+A_majority_Z_controlled_angles,110,hollow_elliptical_mild_10deg,straight,hollow elliptical lumen,10,aligned,4298,0.984807753012208,0.07792214678826269,0.1551832099389436

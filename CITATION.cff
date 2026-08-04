@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use CAPE-RFQ in your work, please cite the associated manuscript and this software release."
+title: "CAPE-RFQ: Counterfactual Axial Projection Energy for Rogue-Fiber Quantification"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Raj
+    email: rkumar3@clemson.edu
+  - family-names: Wilson
+    given-names: Jonathan
+  - family-names: Heider
+    given-names: Dirk
+  - family-names: Pilla
+    given-names: Srikant
+  - family-names: Li
+    given-names: Gang
+version: 1.0.0
+date-released: 2026-08-04
+repository-code: "https://github.com/rkumar3/CAPE-RFQ"
+license: MIT
+keywords:
+  - fiber misalignment
+  - rogue fibers
+  - micro-CT
+  - instance segmentation
+  - ImageJ
+  - Fiji
+  - natural fibers
+preferred-citation:
+  type: article
+  title: "A Counterfactual Axial Projection Energy Algorithm and Fiji/ImageJ Plugin for Fiber-Level Rogue Quantification from Three-Dimensional Instance Maps: CAPE-RFQ"
+  authors:
+    - family-names: Kumar
+      given-names: Raj
+    - family-names: Wilson
+      given-names: Jonathan
+    - family-names: Heider
+      given-names: Dirk
+    - family-names: Pilla
+      given-names: Srikant
+    - family-names: Li
+      given-names: Gang
+  year: 2026
+  journal: "Manuscript in preparation"

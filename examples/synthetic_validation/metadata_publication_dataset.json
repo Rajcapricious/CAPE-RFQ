@@ -1,0 +1,51 @@
+{
+  "dataset_package": "CAPE-RFQ publication synthetic validation set",
+  "axis_order": "ZYX",
+  "voxel_spacing": {
+    "dx": 1.0,
+    "dy": 1.0,
+    "dz": 1.0,
+    "unit": "um"
+  },
+  "known_reference_direction": {
+    "Z": 1.0,
+    "Y": 0.0,
+    "X": 0.0
+  },
+  "label_convention": "0 = background, positive integer = fiber instance",
+  "datasets": {
+    "A_majority_Z_controlled_angles.tif": {
+      "purpose": "Primary all-method comparison. Clear dominant Z direction with controlled rogue populations.",
+      "total_fibers": 110,
+      "expected_histogram_counts": {
+        "0.0": 50,
+        "5.0": 18,
+        "10.0": 26,
+        "20.0": 8,
+        "30.0": 5,
+        "45.0": 3
+      }
+    },
+    "B_cross_section_robustness.tif": {
+      "purpose": "Tests whether hollow/lumen, elliptical, thick, and irregular cross-sections are not falsely interpreted as misalignment.",
+      "total_fibers": 58,
+      "expected_histogram_counts": {
+        "0.0": 40,
+        "15.0": 18
+      }
+    },
+    "C_curved_kinked_rogue_severity.tif": {
+      "purpose": "Tests CAPE/centerline behavior for curved and kinked fibers with a majority aligned reference population.",
+      "total_fibers": 44,
+      "expected_histogram_counts_for_straight_fibers": {
+        "0.0": 24
+      }
+    }
+  },
+  "recommended_paper_use": {
+    "figure_1": "Dataset A expected vs measured histogram/CDF for Known-Ref, Self-Ref, Centerline.",
+    "figure_2": "Dataset B cross-section robustness: 0-degree thick/hollow/elliptical fibers should remain aligned.",
+    "figure_3": "Dataset C curved/kinked severity: theta_CAPE should increase with curvature/kink severity.",
+    "validation_statement": "Use Dataset A for all-method angle distribution validation, Dataset B for lumen/cross-section correction validation, and Dataset C for geometric rogue-severity validation."
+  }
+}

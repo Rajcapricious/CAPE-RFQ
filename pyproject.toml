@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cape-rfq"
+version = "1.0.0"
+description = "Counterfactual Axial Projection Energy for rogue-fiber quantification from 3D instance-label maps."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Raj Kumar", email = "rkumar3@clemson.edu"}
+]
+dependencies = [
+  "numpy==2.4.3",
+  "pandas==3.0.2",
+  "scipy==1.17.1",
+  "tifffile==2026.3.3",
+  "matplotlib==3.10.8",
+  "scikit-image==0.26.0",
+  "imageio==2.37.3"
+]
+keywords = [
+  "micro-CT",
+  "fiber misalignment",
+  "rogue fibers",
+  "instance segmentation",
+  "ImageJ",
+  "Fiji"
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.1"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cape_rfq*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

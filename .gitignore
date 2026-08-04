@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Outputs
+outputs/
+synthetic_output/
+manuscript_reproduction/
+results/
+logs/
+temporary/
+*.log
+*.tmp
+*.bak
+~$*
+
+# Large or confidential datasets
+data/raw/
+data/private/
+data/large/
+
+# Java / Maven
+plugin/target/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
