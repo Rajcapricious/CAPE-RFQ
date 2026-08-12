@@ -7,7 +7,7 @@ This folder contains the Fiji/ImageJ implementation of CAPE-RFQ and the companio
 The current compiled jar is included at:
 
 ```text
-plugin/dist/Rogue_Fiber_Classifier-1.0.0.jar
+plugin/dist/CAPE-RFQ-1.0.0.jar
 ```
 
 To install:
@@ -46,4 +46,3 @@ Important scripts:
 ## Notes for Users
 
 The plugin expects an instance-label image. It does not perform raw micro-CT segmentation. If the reliability audit flags labels, inspect the exported diagnostic maps before interpreting the filtered statistics.
-

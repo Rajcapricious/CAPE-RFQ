@@ -32,7 +32,7 @@ mvn clean package
 The built jar will be created in:
 
 ```text
-plugin/target/Rogue_Fiber_Classifier-1.0.0.jar
+plugin/target/CAPE-RFQ-1.0.0.jar
 ```
 
 ## Install in Fiji

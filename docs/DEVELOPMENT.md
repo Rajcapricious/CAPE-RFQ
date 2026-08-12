@@ -77,7 +77,7 @@ rogue-fiber-classifier/
 │               └── clemson_logo.png             # (optional) Logo displayed in bottom bar
 │
 └── target/
-    └── Rogue_Fiber_Classifier-1.0.0.jar        # Built plugin — copy this to Fiji/plugins/
+    └── CAPE-RFQ-1.0.0.jar                      # Built plugin — copy this to Fiji/plugins/
 ```
 
 ---
@@ -92,7 +92,7 @@ rogue-fiber-classifier/
 </parent>
 
 <groupId>sc.fiji</groupId>
-<artifactId>Rogue_Fiber_Classifier</artifactId>
+<artifactId>CAPE-RFQ</artifactId>
 <version>1.0.0</version>
 <packaging>jar</packaging>
 ```
@@ -338,12 +338,12 @@ $mvn  = "C:\Program Files\apache-maven-3.9.15\bin\mvn.cmd"
 $proj = "C:\Users\rkumar3\OneDrive - Clemson University\Desktop\CT_and_Segmentation\Ben_stacks\CCF (T4) CT Tiff Stacks\90 Degree CCF Center ROI T4 (0)\Python_code\Seg_to_mesh\working_code\rogue-fiber-classifier"
 
 & $mvn -f "$proj\pom.xml" clean package -q
-Copy-Item "$proj\target\Rogue_Fiber_Classifier-1.0.0.jar" "C:\Fiji\plugins\" -Force
+Copy-Item "$proj\target\CAPE-RFQ-1.0.0.jar" "C:\Fiji\plugins\" -Force
 ```
 
 ### 11.3 Verify Deployment
 ```powershell
-Get-Item "C:\Fiji\plugins\Rogue_Fiber_Classifier-1.0.0.jar" | Select Name, LastWriteTime
+Get-Item "C:\Fiji\plugins\CAPE-RFQ-1.0.0.jar" | Select Name, LastWriteTime
 ```
 
 ### 11.4 Test in Fiji
@@ -448,8 +448,8 @@ Copy-Item "path\to\MyPlugin\target\MyPlugin-1.0.0.jar" "C:\Fiji\plugins\" -Force
 ```
 Plugin source:    rogue-fiber-classifier\src\main\java\sc\fiji\rogueFiber\
 Resources:        rogue-fiber-classifier\src\main\resources\sc\fiji\rogueFiber\
-Built JAR:        rogue-fiber-classifier\target\Rogue_Fiber_Classifier-1.0.0.jar
-Deployed to:      C:\Fiji\plugins\Rogue_Fiber_Classifier-1.0.0.jar
+Built JAR:        plugin\target\CAPE-RFQ-1.0.0.jar
+Deployed to:      C:\Fiji\plugins\CAPE-RFQ-1.0.0.jar
 Fiji executable:  C:\Fiji\ImageJ-win64.exe
 Maven:            C:\Program Files\apache-maven-3.9.15\bin\mvn.cmd
 User prefs:       C:\Users\rkumar3\.imagej\IJ_Prefs.txt

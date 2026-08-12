@@ -82,7 +82,7 @@ print(summary)
 The compiled plugin jar is included at:
 
 ```text
-plugin/dist/CAPE-RFQ_-1.0.0.jar
+plugin/dist/CAPE-RFQ-1.0.0.jar
 ```
 
 Copy the jar into the `plugins/` folder of a Fiji installation and restart Fiji. The plugin then appears as:

@@ -30,7 +30,7 @@ pytest
 Use the prebuilt jar:
 
 ```text
-plugin/dist/Rogue_Fiber_Classifier-1.0.0.jar
+plugin/dist/CAPE-RFQ-1.0.0.jar
 ```
 
 Copy it into your Fiji plugins folder and restart Fiji:

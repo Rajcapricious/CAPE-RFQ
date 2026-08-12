@@ -13,7 +13,7 @@
     </parent>
 
     <groupId>sc.fiji</groupId>
-    <artifactId>CAPE-RFQ_</artifactId>
+    <artifactId>CAPE-RFQ</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
@@ -130,7 +130,7 @@
                             <Plugin-Class>sc.fiji.rogueFiber.RogueFiberClassifier</Plugin-Class>
                         </manifestEntries>
                     </archive>
-                    <finalName>CAPE-RFQ_-${project.version}</finalName>
+                    <finalName>CAPE-RFQ-${project.version}</finalName>
                 </configuration>
             </plugin>
         </plugins>
@@ -160,7 +160,7 @@
                                 </goals>
                                 <configuration>
                                     <target>
-                                        <copy file="${project.build.directory}/CAPE-RFQ_-${project.version}.jar"
+                                        <copy file="${project.build.directory}/CAPE-RFQ-${project.version}.jar"
                                               todir="${fiji.app.dir}/plugins/"
                                               overwrite="true"/>
                                     </target>
