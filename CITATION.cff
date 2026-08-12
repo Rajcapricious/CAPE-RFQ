@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use CAPE-RFQ in your work, please cite the associated manuscript and this software release."
 title: "CAPE-RFQ: Counterfactual Axial Projection Energy for Rogue-Fiber Quantification"
 type: software
@@ -16,7 +16,7 @@ authors:
     given-names: Gang
 version: 1.0.0
 date-released: 2026-08-04
-repository-code: "https://github.com/rkumar3/CAPE-RFQ"
+repository-code: "https://github.com/Rajcapricious/CAPE-RFQ"
 license: MIT
 keywords:
   - fiber misalignment

@@ -6,7 +6,7 @@ import ij.plugin.PlugIn;
 import javax.swing.SwingUtilities;
 
 /**
- * Main entry point for the Rogue Fiber Classifier Fiji plugin.
+ * Main entry point for the CAPE-RFQ: Fiber Architecture Quantification Fiji plugin.
  * Dispatches to sub-commands based on the argument passed via plugins.config.
  */
 public class RogueFiberClassifier implements PlugIn {
@@ -51,7 +51,7 @@ public class RogueFiberClassifier implements PlugIn {
     }
 
     private void showMainDialog() {
-        IJ.log("[FiberArch] Opening Fiber Architecture Quantification dialog...");
+        IJ.log("[CAPE-RFQ] Opening CAPE-RFQ: Fiber Architecture Quantification dialog...");
         try {
             SwingUtilities.invokeLater(() -> {
                 try {
@@ -62,12 +62,12 @@ public class RogueFiberClassifier implements PlugIn {
                     dialog.toFront();
                     dialog.requestFocus();
                 } catch (Throwable t) {
-                    IJ.log("[FiberArch] ERROR: " + t.getClass().getName() + ": " + t.getMessage());
+                    IJ.log("[CAPE-RFQ] ERROR: " + t.getClass().getName() + ": " + t.getMessage());
                     IJ.handleException(t);
                 }
             });
         } catch (Throwable t) {
-            IJ.log("[FiberArch] ERROR launching dialog: " + t.getMessage());
+            IJ.log("[CAPE-RFQ] ERROR launching dialog: " + t.getMessage());
             IJ.handleException(t);
         }
     }

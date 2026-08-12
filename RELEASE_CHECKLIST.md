@@ -1,4 +1,4 @@
-# Release Checklist
+﻿# Release Checklist
 
 Use this short checklist before making the GitHub repository public.
 
@@ -29,4 +29,4 @@ Use this short checklist before making the GitHub repository public.
 - [ ] Run the bundled example and compare against `examples/expected_outputs/`.
 - [ ] Build the Fiji plugin with Maven if you plan to release a newly compiled jar.
 - [ ] Confirm no private micro-CT data, local paths, or temporary outputs are staged for upload.
-- [ ] Replace or confirm the GitHub URL in `CITATION.cff` if the repository will not be `https://github.com/rkumar3/CAPE-RFQ`.
+- [ ] Replace or confirm the GitHub URL in `CITATION.cff` if the repository will not be `https://github.com/Rajcapricious/CAPE-RFQ`.

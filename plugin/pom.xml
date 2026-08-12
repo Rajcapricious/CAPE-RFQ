@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
@@ -13,13 +13,15 @@
     </parent>
 
     <groupId>sc.fiji</groupId>
-    <artifactId>Rogue_Fiber_Classifier</artifactId>
+    <artifactId>CAPE-RFQ_</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Rogue Fiber Classifier</name>
-    <description>Fiji plugin for fiber misalignment analysis from micro-CT label maps</description>
-    <url>https://github.com/rkumar3/CAPE-RFQ</url>
+    <name>CAPE-RFQ: Fiber Architecture Quantification</name>
+    <description>Fiji plugin for three-dimensional fiber misalignment and rogue-fiber
+        quantification from micro-CT instance-label maps, implementing the CAPE-RFQ
+        (Counterfactual Axial Projection Energy for Rogue Fiber Quantification) method.</description>
+    <url>https://github.com/Rajcapricious/CAPE-RFQ</url>
     <inceptionYear>2026</inceptionYear>
 
     <licenses>
@@ -34,10 +36,11 @@
         <developer>
             <id>rajkumar</id>
             <name>Raj Kumar</name>
-            <email>rkumar3@clemson.edu</email>
+            <email>rajme0927@gmail.com</email>
             <organization>Clemson University</organization>
             <roles>
                 <role>developer</role>
+                <role>maintainer</role>
             </roles>
         </developer>
     </developers>
@@ -63,25 +66,28 @@
 
     <issueManagement>
         <system>GitHub Issues</system>
-        <url>https://github.com/rkumar3/CAPE-RFQ/issues</url>
+        <url>https://github.com/Rajcapricious/CAPE-RFQ/issues</url>
     </issueManagement>
 
     <ciManagement>
         <system>GitHub Actions</system>
-        <url>https://github.com/rkumar3/CAPE-RFQ/actions</url>
+        <url>https://github.com/Rajcapricious/CAPE-RFQ/actions</url>
     </ciManagement>
 
     <scm>
-        <connection>scm:git:https://github.com/rkumar3/CAPE-RFQ</connection>
-        <url>https://github.com/rkumar3/CAPE-RFQ</url>
+        <connection>scm:git:https://github.com/Rajcapricious/CAPE-RFQ</connection>
+        <developerConnection>scm:git:git@github.com:Rajcapricious/CAPE-RFQ.git</developerConnection>
+        <tag>HEAD</tag>
+        <url>https://github.com/Rajcapricious/CAPE-RFQ</url>
     </scm>
 
     <properties>
         <package-name>sc.fiji.rogueFiber</package-name>
         <license.licenseName>mit</license.licenseName>
-        <license.copyrightOwners>Raj Kumar, Clemson University</license.copyrightOwners>
+        <license.copyrightOwners>Raj Kumar and contributors</license.copyrightOwners>
         <maven.compiler.source>8</maven.compiler.source>
         <maven.compiler.target>8</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <repositories>
@@ -124,13 +130,15 @@
                             <Plugin-Class>sc.fiji.rogueFiber.RogueFiberClassifier</Plugin-Class>
                         </manifestEntries>
                     </archive>
-                    <finalName>Rogue_Fiber_Classifier-1.0.0</finalName>
+                    <finalName>CAPE-RFQ_-${project.version}</finalName>
                 </configuration>
             </plugin>
         </plugins>
     </build>
 
     <profiles>
+        <!-- Build and install straight into Fiji:
+             mvn clean package -Dfiji.app.dir="C:/Fiji" -->
         <profile>
             <id>copyToFiji</id>
             <activation>
@@ -152,7 +160,7 @@
                                 </goals>
                                 <configuration>
                                     <target>
-                                        <copy file="${project.build.directory}/Rogue_Fiber_Classifier-1.0.0.jar"
+                                        <copy file="${project.build.directory}/CAPE-RFQ_-${project.version}.jar"
                                               todir="${fiji.app.dir}/plugins/"
                                               overwrite="true"/>
                                     </target>

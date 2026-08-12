@@ -1,0 +1,68 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  plugin:
+    name: Build Fiji plugin
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 8
+        uses: actions/setup-java@v4
+        with:
+          java-version: '8'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Build
+        working-directory: plugin
+        run: mvn --batch-mode --update-snapshots clean package
+
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: CAPE-RFQ-plugin
+          path: plugin/target/CAPE-RFQ_-*.jar
+          if-no-files-found: error
+
+  python:
+    name: Test Python package
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        # requirements.txt pins numpy 2.4 / pandas 3.0, which need Python >= 3.11.
+        # environment.yml pins 3.12.
+        python-version: ['3.11', '3.12']
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Run tests
+        run: pytest tests/ -v
+
+      - name: Byte-compile bundled plugin pipelines
+        run: python -m compileall -q plugin/src/main/resources/sc/fiji/rogueFiber/

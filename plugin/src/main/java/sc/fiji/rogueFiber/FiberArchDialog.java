@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.function.Consumer;
 
 /**
- * Fiber Architecture Quantification — CAPE-RFQ Plugin
+ * CAPE-RFQ: Fiber Architecture Quantification
  * Tab 1 — Known-Reference CAPE-RFQ
  * Tab 2 — Self-Referenced CAPE-RFQ
  * Tab 3 — Comparative Analysis
@@ -265,7 +265,7 @@ public class FiberArchDialog extends JFrame {
     // ─────────────────────────────────────────────────────────────────────────
 
     public FiberArchDialog() {
-        super("Fiber Architecture Quantification");
+        super("CAPE-RFQ: Fiber Architecture Quantification");
         initFields();
         buildUI();
         loadPrefs();
@@ -448,7 +448,7 @@ public class FiberArchDialog extends JFrame {
             BorderFactory.createMatteBorder(0, 0, 1, 0, new Color(0xDD, 0xDD, 0xDD)),
             BorderFactory.createEmptyBorder(8, 20, 8, 20)));
 
-        JLabel title = new JLabel("Fiber Architecture Quantification", SwingConstants.CENTER);
+        JLabel title = new JLabel("CAPE-RFQ: Fiber Architecture Quantification", SwingConstants.CENTER);
         title.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 22));
         title.setForeground(new Color(0x3E, 0x1C, 0x00));  // dark brown on white
 

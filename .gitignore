@@ -1,45 +1,81 @@
-# Python
+# ── Python ────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+env/
+venv/
+.venv/
+ENV/
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .coverage
 htmlcov/
-/build/
-/dist/
-*.egg-info/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 
-# Environments
-.venv/
-venv/
-env/
-.env
-
-# Outputs
-outputs/
-synthetic_output/
-manuscript_reproduction/
-results/
-logs/
-temporary/
-*.log
-*.tmp
-*.bak
-~$*
-
-# Large or confidential datasets
-data/raw/
-data/private/
-data/large/
-
-# Java / Maven
+# ── Java / Maven (plugin/) ────────────────────────────────────────
 plugin/target/
+*.class
+hs_err_pid*
+replay_pid*
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
 
-# OS and editors
+# NOTE: plugin/dist/ holds the released JAR and IS tracked deliberately,
+# so the plugin can be installed without building. The blanket dist/
+# rule above is re-allowed here.
+!plugin/dist/
+!plugin/dist/*.jar
+
+# ── IDEs ──────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# ── OS ────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
+desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# ── Analysis output ───────────────────────────────────────────────
+# Result folders produced by plugin/pipeline runs. The curated
+# examples/expected_outputs/ set is tracked and excluded from these rules.
+outputs/*
+!outputs/.gitkeep
+CAPE_results_*/
+CAPE_SelfRef_*/
+CAPE_Compare_*/
+*_run_*/
+
+# ── Local scratch ─────────────────────────────────────────────────
+*.bak
+*.orig
+*.local
+codex_backup*/

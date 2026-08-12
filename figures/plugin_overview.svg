@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="820" height="1000" viewBox="0 0 820 1000" version="1.1">
+
+  <title>CAPE-RFQ: Fiber Architecture Quantification plugin — workflow</title>
+  <desc>A single 3D instance label map is loaded into the plugin. The user selects one of four analysis modules, configures it through the sidebar, and runs it. Results are inspected in tabs inside the plugin, with audit-filtered reliable-fiber results kept in a separate tab. Every run writes per-fiber tables, label maps, figures, and a record of the settings.</desc>
+
+  <rect x="0" y="0" width="820" height="1000" fill="#FFFFFF"/>
+
+  <!-- ══════════════════════════════════════════════════════════
+       LAYER: INPUT
+       ══════════════════════════════════════════════════════════ -->
+  <g id="Input">
+    <text x="24" y="36" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#E06C00" letter-spacing="1.6">INPUT</text>
+
+    <!-- stack of slices -->
+    <g id="Input_Stack">
+      <rect x="40" y="46" width="86" height="15" fill="#F2F2F2" stroke="#8C8C8C" stroke-width="0.9"/>
+      <rect x="32" y="57" width="86" height="15" fill="#F2F2F2" stroke="#8C8C8C" stroke-width="0.9"/>
+      <rect x="24" y="68" width="86" height="18" fill="#EAEAEA" stroke="#4D4D4D" stroke-width="1.1"/>
+      <circle cx="38" cy="77" r="4.4" fill="#7E9E8C"/>
+      <circle cx="52" cy="77" r="4.4" fill="#6E5566"/>
+      <circle cx="66" cy="77" r="4.4" fill="#5D7F8E"/>
+      <circle cx="80" cy="77" r="4.4" fill="#8A7A46"/>
+      <circle cx="94" cy="77" r="4.4" fill="#4A4470"/>
+    </g>
+
+    <text x="132" y="54" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Three-dimensional instance label map</text>
+    <text x="132" y="72" font-family="Times New Roman, Times, serif" font-size="12" fill="#4D4D4D">One TIFF stack. Voxel value 0 is background; every fiber</text>
+    <text x="132" y="88" font-family="Times New Roman, Times, serif" font-size="12" fill="#4D4D4D">carries its own positive integer. Nothing else is required.</text>
+
+    <!-- arrow into window -->
+    <line x1="410" y1="96" x2="410" y2="108" stroke="#E06C00" stroke-width="2"/>
+    <polygon points="404,107 416,107 410,117" fill="#E06C00"/>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════════════
+       LAYER: PLUGIN WINDOW
+       ══════════════════════════════════════════════════════════ -->
+  <g id="Plugin_Window">
+
+    <rect x="24" y="118" width="772" height="430" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+
+    <!-- ── Title bar ── -->
+    <g id="Title_Bar">
+      <rect x="24" y="118" width="772" height="34" fill="#F5F5F5"/>
+      <line x1="24" y1="152" x2="796" y2="152" stroke="#B3B3B3" stroke-width="0.9"/>
+      <text x="410" y="136" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" fill="#1A1A1A" text-anchor="middle">CAPE-RFQ: Fiber Architecture Quantification</text>
+      <text x="410" y="148" font-family="Times New Roman, Times, serif" font-size="9" fill="#666666" text-anchor="middle">3D Fiber Misalignment  ·  Orientation Analysis  ·  Rogue Fiber Quantification</text>
+    </g>
+
+    <!-- ── Preset toolbar ── -->
+    <g id="Toolbar">
+      <rect x="36"  y="158" width="80"  height="15" fill="#FFFFFF" stroke="#999999" stroke-width="0.8"/>
+      <text x="76"  y="169" font-family="Times New Roman, Times, serif" font-size="9" fill="#333333" text-anchor="middle">Save Preset</text>
+      <rect x="122" y="158" width="80"  height="15" fill="#FFFFFF" stroke="#999999" stroke-width="0.8"/>
+      <text x="162" y="169" font-family="Times New Roman, Times, serif" font-size="9" fill="#333333" text-anchor="middle">Load Preset</text>
+      <rect x="208" y="158" width="108" height="15" fill="#FFFFFF" stroke="#999999" stroke-width="0.8"/>
+      <text x="262" y="169" font-family="Times New Roman, Times, serif" font-size="9" fill="#333333" text-anchor="middle">Export for Methods</text>
+      <rect x="322" y="158" width="104" height="15" fill="#FFFFFF" stroke="#999999" stroke-width="0.8"/>
+      <text x="374" y="169" font-family="Times New Roman, Times, serif" font-size="9" fill="#333333" text-anchor="middle">Load Previous Run</text>
+    </g>
+
+    <!-- ── Module tabs ── -->
+    <g id="Module_Tabs">
+      <rect x="24"  y="178" width="175" height="30" fill="#1565C0"/>
+      <text x="111" y="197" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Known-Ref CAPE-RFQ</text>
+      <rect x="199" y="178" width="170" height="30" fill="#4A8C4E"/>
+      <text x="284" y="197" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Self-Ref CAPE-RFQ</text>
+      <rect x="369" y="178" width="110" height="30" fill="#8244AD"/>
+      <text x="424" y="197" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Centerline</text>
+      <rect x="479" y="178" width="180" height="30" fill="#2E9AA3"/>
+      <text x="569" y="197" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Comparative Analysis</text>
+      <line x1="24" y1="208" x2="796" y2="208" stroke="#B3B3B3" stroke-width="0.9"/>
+    </g>
+
+    <!-- ── Sidebar ── -->
+    <g id="Sidebar">
+      <rect x="24" y="208" width="148" height="262" fill="#FAFAFA"/>
+      <line x1="172" y1="208" x2="172" y2="470" stroke="#B3B3B3" stroke-width="0.9"/>
+
+      <rect x="34" y="216" width="128" height="32" fill="#00838F"/>
+      <text x="98" y="236" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Input Files</text>
+
+      <rect x="34" y="254" width="128" height="32" fill="#00838F"/>
+      <text x="98" y="274" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Reference Direction</text>
+
+      <rect x="34" y="292" width="128" height="32" fill="#00838F"/>
+      <text x="98" y="312" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CAPE Parameters</text>
+
+      <rect x="34" y="330" width="128" height="32" fill="#00838F"/>
+      <text x="98" y="350" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Plot Settings</text>
+
+      <text x="98" y="388" font-family="Times New Roman, Times, serif" font-size="9" fill="#666666" text-anchor="middle">Slice Navigation</text>
+      <line x1="44" y1="398" x2="152" y2="398" stroke="#666666" stroke-width="1.2"/>
+      <circle cx="56" cy="398" r="4.4" fill="#4D4D4D"/>
+
+      <rect x="34" y="418" width="128" height="30" fill="#006E79"/>
+      <text x="98" y="437" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Run CAPE-RFQ</text>
+
+      <rect x="34" y="450" width="128" height="16" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.8"/>
+      <text x="98" y="462" font-family="Times New Roman, Times, serif" font-size="9" fill="#999999" text-anchor="middle">Stop</text>
+    </g>
+
+    <!-- ── Result tabs ── -->
+    <g id="Result_Tabs">
+      <rect x="172" y="208" width="76" height="26" fill="#00ACC1"/>
+      <text x="210" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Instance Map</text>
+      <rect x="248" y="208" width="61" height="26" fill="#00838F"/>
+      <text x="278" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Histogram</text>
+      <rect x="309" y="208" width="31" height="26" fill="#00838F"/>
+      <text x="324" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CDF</text>
+      <rect x="340" y="208" width="66" height="26" fill="#00838F"/>
+      <text x="373" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Thresh. Bar</text>
+      <rect x="406" y="208" width="56" height="26" fill="#00838F"/>
+      <text x="434" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Len vs θ</text>
+      <rect x="462" y="208" width="56" height="26" fill="#00838F"/>
+      <text x="490" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Vol vs θ</text>
+      <rect x="518" y="208" width="71" height="26" fill="#00838F"/>
+      <text x="553" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3D Severity</text>
+      <rect x="589" y="208" width="93" height="26" fill="#6A1B9A"/>
+      <text x="635" y="225" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Reliable Fibers</text>
+    </g>
+
+    <!-- ── Preview canvas ── -->
+    <g id="Preview_Canvas">
+      <rect x="172" y="234" width="624" height="236" fill="#000000"/>
+      <path d="M186 248 q42 26 16 60 q-22 32 6 56 q24 22 4 52 l-34 0 l0 -168 z" fill="#4A6B5C"/>
+      <path d="M230 244 q30 40 6 84 q-20 34 14 70 l48 0 q-28 -48 -4 -86 q20 -34 -8 -68 z" fill="#7E9E8C"/>
+      <path d="M308 250 q52 20 36 66 q-14 42 24 74 l60 0 q-40 -44 -20 -88 q16 -38 -18 -56 z" fill="#6E5566"/>
+      <path d="M414 242 q62 28 40 80 q-18 42 28 76 l64 0 q-46 -46 -24 -96 q20 -40 -20 -62 z" fill="#3E6B4C"/>
+      <ellipse cx="590" cy="312" rx="46" ry="38" fill="#7A5250"/>
+      <ellipse cx="590" cy="312" rx="12" ry="9" fill="#000000"/>
+      <ellipse cx="704" cy="332" rx="36" ry="48" fill="#5D7F8E"/>
+      <ellipse cx="704" cy="332" rx="10" ry="14" fill="#000000"/>
+      <path d="M186 400 q54 -12 82 16 q36 34 96 24 l0 28 l-178 0 z" fill="#6B3A54"/>
+      <ellipse cx="540" cy="420" rx="44" ry="34" fill="#8A7A46"/>
+      <ellipse cx="540" cy="420" rx="12" ry="9" fill="#000000"/>
+      <ellipse cx="694" cy="428" rx="40" ry="30" fill="#4A4470"/>
+      <rect x="172" y="234" width="624" height="236" fill="none" stroke="#B3B3B3" stroke-width="0.9"/>
+      <rect x="180" y="440" width="112" height="20" fill="#000000" fill-opacity="0.65"/>
+      <text x="188" y="454" font-family="Times New Roman, Times, serif" font-size="10" fill="#FFFFFF">Slice:  1 / 151</text>
+    </g>
+
+    <!-- ── Pipeline log ── -->
+    <g id="Pipeline_Log">
+      <rect x="24" y="470" width="772" height="78" fill="#FAFAFA"/>
+      <line x1="24" y1="470" x2="796" y2="470" stroke="#B3B3B3" stroke-width="0.9"/>
+      <text x="36" y="486" font-family="Times New Roman, Times, serif" font-size="9" font-weight="bold" fill="#666666" letter-spacing="0.8">PIPELINE LOG</text>
+      <text xml:space="preserve" x="36" y="502" font-family="Courier New, Courier, monospace" font-size="9" fill="#333333">[CAPE] Audit complete: 80 reliable | 9 underseg | 5 overseg</text>
+      <text xml:space="preserve" x="36" y="516" font-family="Courier New, Courier, monospace" font-size="9" fill="#333333">[CAPE] Accepted 94 / 108 labels     Mean theta (all)     : 25.42°</text>
+      <text xml:space="preserve" x="36" y="530" font-family="Courier New, Courier, monospace" font-size="9" fill="#333333">[CAPE] Reliable 80                  Mean theta (reliable): 23.42°</text>
+      <text xml:space="preserve" x="36" y="544" font-family="Courier New, Courier, monospace" font-size="9" fill="#E06C00">[CAPE] Results -&gt; D:\...\run_20260715_140536\</text>
+    </g>
+
+    <!-- ── Callout numbers ── -->
+    <g id="Callout_Numbers">
+      <circle cx="312" cy="166" r="10" fill="#1A1A1A"/>
+      <text x="312" y="170" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+
+      <circle cx="690" cy="193" r="10" fill="#1A1A1A"/>
+      <text x="690" y="197" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+
+      <circle cx="152" cy="222" r="10" fill="#1A1A1A"/>
+      <text x="152" y="226" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+
+      <circle cx="152" cy="298" r="10" fill="#1A1A1A"/>
+      <text x="152" y="302" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+
+      <circle cx="152" cy="433" r="10" fill="#1A1A1A"/>
+      <text x="152" y="437" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+
+      <line x1="418" y1="234" x2="418" y2="248" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="418" cy="258" r="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1"/>
+      <text x="418" y="262" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#1A1A1A" text-anchor="middle">6</text>
+
+      <line x1="635" y1="234" x2="635" y2="248" stroke="#B98CE8" stroke-width="1.2"/>
+      <circle cx="635" cy="258" r="10" fill="#6A1B9A" stroke="#FFFFFF" stroke-width="1"/>
+      <text x="635" y="262" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+
+      <circle cx="770" cy="510" r="10" fill="#1A1A1A"/>
+      <text x="770" y="514" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8</text>
+    </g>
+  </g>
+
+  <!-- arrow window → output -->
+  <line x1="410" y1="550" x2="410" y2="560" stroke="#E06C00" stroke-width="2"/>
+  <polygon points="404,559 416,559 410,569" fill="#E06C00"/>
+
+  <!-- ══════════════════════════════════════════════════════════
+       LAYER: OUTPUT
+       ══════════════════════════════════════════════════════════ -->
+  <g id="Output">
+    <text x="24" y="586" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#E06C00" letter-spacing="1.6">OUTPUT</text>
+    <line x1="86" y1="582" x2="796" y2="582" stroke="#E06C00" stroke-width="0.9"/>
+
+    <!-- Box 1 -->
+    <g id="Output_Tables">
+      <rect x="24" y="596" width="252" height="112" fill="#FAFAFA" stroke="#B3B3B3" stroke-width="0.9"/>
+      <text x="36" y="614" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Per-fiber and summary tables</text>
+      <text x="36" y="632" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">per_fiber_CAPE.csv</text>
+      <text x="36" y="647" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">per_fiber_CAPE_reliable.csv</text>
+      <text x="36" y="662" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">summary_CAPE.csv  ·  .json</text>
+      <text x="36" y="677" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">instance_audit.csv</text>
+      <text x="36" y="697" font-family="Times New Roman, Times, serif" font-size="10" fill="#666666">Rejected labels are listed with their reason.</text>
+    </g>
+
+    <!-- Box 2 -->
+    <g id="Output_Maps">
+      <rect x="286" y="596" width="252" height="112" fill="#FAFAFA" stroke="#B3B3B3" stroke-width="0.9"/>
+      <text x="298" y="614" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Label maps for Fiji</text>
+      <text x="298" y="632" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">accepted_fibers.tif</text>
+      <text x="298" y="647" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">rogue_fibers.tif</text>
+      <text x="298" y="662" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">CAPE_severity_map.tif</text>
+      <text x="298" y="677" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">integrity_status_map.tif</text>
+      <text x="298" y="697" font-family="Times New Roman, Times, serif" font-size="10" fill="#666666">Overlay on the scan to locate flagged fibers.</text>
+    </g>
+
+    <!-- Box 3 -->
+    <g id="Output_Figures">
+      <rect x="548" y="596" width="248" height="112" fill="#FDF3E9" stroke="#E06C00" stroke-width="1.1"/>
+      <text x="560" y="614" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Figures and run record</text>
+      <text x="560" y="632" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">plots/</text>
+      <text x="560" y="647" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">plots/reliable_fibers/</text>
+      <text x="560" y="662" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">CAPE_parameters.json</text>
+      <text x="560" y="677" font-family="Times New Roman, Times, serif" font-size="10" font-style="italic" fill="#333333">QC_report_CAPE.txt</text>
+      <text x="560" y="697" font-family="Times New Roman, Times, serif" font-size="10" fill="#666666">Settings and versions, enough to repeat the run.</text>
+    </g>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════════════
+       LAYER: KEY
+       ══════════════════════════════════════════════════════════ -->
+  <g id="Key">
+    <line x1="24" y1="726" x2="796" y2="726" stroke="#1A1A1A" stroke-width="0.9"/>
+
+    <!-- ── Column 1 ── -->
+    <g id="Key_Column_1">
+      <circle cx="34" cy="748" r="9" fill="#1A1A1A"/>
+      <text x="34" y="752" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+      <text x="52" y="752" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Presets and reporting.</text>
+      <text x="52" y="768" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Save and reload a full parameter set; Export for</text>
+      <text x="52" y="784" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Methods writes the settings out for publication.</text>
+
+      <circle cx="34" cy="812" r="9" fill="#1A1A1A"/>
+      <text x="34" y="816" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+      <text x="52" y="816" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Analysis modules.</text>
+      <text x="52" y="832" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Known-reference, self-referenced, centerline, and</text>
+      <text x="52" y="848" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">comparison. Each runs independently.</text>
+
+      <circle cx="34" cy="876" r="9" fill="#1A1A1A"/>
+      <text x="34" y="880" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+      <text x="52" y="880" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Input and calibration.</text>
+      <text x="52" y="896" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Select the label map and enter voxel size, so all</text>
+      <text x="52" y="912" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">results are given in physical units.</text>
+
+      <circle cx="34" cy="940" r="9" fill="#1A1A1A"/>
+      <text x="34" y="944" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+      <text x="52" y="944" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Analysis parameters.</text>
+      <text x="52" y="960" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Set the minimum fiber size and the angles above</text>
+      <text x="52" y="976" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">which a fiber is classified as rogue.</text>
+    </g>
+
+    <!-- ── Column 2 ── -->
+    <g id="Key_Column_2">
+      <circle cx="430" cy="748" r="9" fill="#1A1A1A"/>
+      <text x="430" y="752" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+      <text x="448" y="752" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Execution.</text>
+      <text x="448" y="768" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">One control runs the complete analysis. No external</text>
+      <text x="448" y="784" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">scripts and no intermediate files to manage.</text>
+
+      <circle cx="430" cy="812" r="9" fill="#1A1A1A"/>
+      <text x="430" y="816" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+      <text x="448" y="816" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">All-fiber results.</text>
+      <text x="448" y="832" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Distribution, thresholds, angle against length and</text>
+      <text x="448" y="848" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">volume, and a three-dimensional severity map.</text>
+
+      <circle cx="430" cy="876" r="9" fill="#6A1B9A"/>
+      <text x="430" y="880" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+      <text x="448" y="880" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#6A1B9A">Reliable-fiber results.</text>
+      <text x="448" y="896" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">The audit-filtered subset, in its own tab, so that it</text>
+      <text x="448" y="912" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">supplements rather than replaces the full set.</text>
+
+      <circle cx="430" cy="940" r="9" fill="#1A1A1A"/>
+      <text x="430" y="944" font-family="Times New Roman, Times, serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8</text>
+      <text x="448" y="944" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" fill="#1A1A1A">Progress and location.</text>
+      <text x="448" y="960" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">Live status, the audit tally, both population means,</text>
+      <text x="448" y="976" font-family="Times New Roman, Times, serif" font-size="12" fill="#333333">and the output folder printed on completion.</text>
+    </g>
+  </g>
+
+</svg>

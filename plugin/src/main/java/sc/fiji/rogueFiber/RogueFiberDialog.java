@@ -616,7 +616,7 @@ public class RogueFiberDialog extends JFrame {
         JPanel adv1 = addRow(p, gc, row++, "Histogram bins:", spHistBins, "");
         JPanel adv2 = addRow(p, gc, row++, "Plot DPI:", spPlotDpi, "");
         addRow(p, gc, row++, "Python executable:", tfPythonExe,
-               "Full path to a Python executable, or just 'python' if it is on PATH.");
+               "Full path e.g. C:\\Python311\\python.exe, or just 'python' if on PATH.");
 
         gc.gridx = 0; gc.gridy = row++; gc.gridwidth = 3;
         p.add(cbOpenFolder,  gc);

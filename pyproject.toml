@@ -7,7 +7,7 @@ name = "cape-rfq"
 version = "1.0.0"
 description = "Counterfactual Axial Projection Energy for rogue-fiber quantification from 3D instance-label maps."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [
   {name = "Raj Kumar", email = "rkumar3@clemson.edu"}

@@ -25,7 +25,7 @@ import java.util.function.Consumer;
 
 /**
  * Dialog for the Centerline Comparator tool, integrated into the
- * Rogue Fiber Classifier plugin.  Accepts a high-envelope binary mask
+ * CAPE-RFQ: Fiber Architecture Quantification plugin.  Accepts a high-envelope binary mask
  * (Input 1) and an instance label map (Input 2), then drives the
  * fiber_centerline_pipeline.py backend.
  */

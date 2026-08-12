@@ -24,7 +24,9 @@ CAPE-RFQ/
   examples/                 Compact example map, parameters, and expected outputs
   docs/                     Installation, input-format, algorithm, and parameter notes
   tests/                    Basic algorithm behavior tests
-  figures/                  Workflow figure
+  figures/                  Workflow and plugin-interface figures
+  outputs/                  Default destination for generated results (git-ignored)
+  .github/workflows/        CI: builds the plugin jar and checks the Python package
 ```
 
 ## Input Requirements
@@ -80,10 +82,25 @@ print(summary)
 The compiled plugin jar is included at:
 
 ```text
-plugin/dist/Rogue_Fiber_Classifier-1.0.0.jar
+plugin/dist/CAPE-RFQ_-1.0.0.jar
 ```
 
-Copy the jar into the `plugins/` folder of a Fiji installation, restart Fiji, and open the CAPE-RFQ command from the plugin menu. Source code and build instructions are in `plugin/`.
+Copy the jar into the `plugins/` folder of a Fiji installation and restart Fiji. The plugin then appears as:
+
+```text
+Plugins > CAPE-RFQ: Fiber Architecture Quantification
+```
+
+Source code and build instructions are in `plugin/`. To build from source and install in one step:
+
+```bash
+cd plugin
+mvn clean package -Dfiji.app.dir="C:/Fiji"
+```
+
+![Plugin workflow](figures/plugin_overview.png)
+
+The interface takes the same instance-label map described above, provides known-reference, self-referenced, centerline, and comparative modules, and keeps reliability-filtered results in a separate tab so they supplement rather than replace the full-population statistics.
 
 ## Outputs
 

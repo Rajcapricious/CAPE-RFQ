@@ -4,12 +4,12 @@ import javax.swing.*;
 import java.awt.*;
 
 /**
- * About dialog for the Rogue Fiber Classifier plugin.
+ * About dialog for the CAPE-RFQ: Fiber Architecture Quantification plugin.
  */
 public class AboutDialog extends JDialog {
 
     public AboutDialog() {
-        super((Frame) null, "About - Rogue Fiber Classifier", true);
+        super((Frame) null, "About — CAPE-RFQ: Fiber Architecture Quantification", true);
         buildUI();
         pack();
         setResizable(false);
@@ -21,6 +21,7 @@ public class AboutDialog extends JDialog {
         JPanel content = new JPanel(new BorderLayout(10, 10));
         content.setBorder(BorderFactory.createEmptyBorder(18, 18, 14, 18));
 
+        // Header row: icon + title
         JPanel header = new JPanel(new FlowLayout(FlowLayout.LEFT, 10, 0));
         JLabel iconLabel = new JLabel();
         iconLabel.setPreferredSize(new Dimension(48, 48));
@@ -33,7 +34,7 @@ public class AboutDialog extends JDialog {
         iconLabel.add(rfLabel);
 
         JPanel titlePanel = new JPanel(new GridLayout(2, 1, 0, 2));
-        JLabel nameLabel = new JLabel("Rogue Fiber Classifier");
+        JLabel nameLabel = new JLabel("CAPE-RFQ: Fiber Architecture Quantification");
         nameLabel.setFont(nameLabel.getFont().deriveFont(Font.BOLD, 16f));
         JLabel versionLabel = new JLabel("Version 1.0.0");
         versionLabel.setForeground(Color.GRAY);
@@ -44,6 +45,7 @@ public class AboutDialog extends JDialog {
         header.add(titlePanel);
         content.add(header, BorderLayout.NORTH);
 
+        // Body
         JTextArea body = new JTextArea();
         body.setEditable(false);
         body.setLineWrap(true);
@@ -54,13 +56,14 @@ public class AboutDialog extends JDialog {
         body.setText(
                 "Author:  Raj Kumar, Clemson University\n\n" +
                 "Description:\n" +
-                "This plugin quantifies fiber misalignment from 3D instance-label maps " +
-                "using CAPE-RFQ, self-referenced CAPE-RFQ, and centerline/PCA benchmark " +
-                "workflows. Each positive label is treated as one candidate fiber. Outputs " +
-                "include per-fiber CSV tables, summary metrics, reliability-audit flags, " +
-                "threshold-wise rogue fractions, and publication-quality plots.\n\n" +
-                "GitHub:  https://github.com/rkumar3/CAPE-RFQ\n\n" +
-                "Citation:  Kumar R. et al. (2026). CAPE-RFQ software and associated manuscript."
+                "This plugin quantifies fiber misalignment in micro-CT label maps using " +
+                "PCA-based orientation tensors. Individual fiber label objects are extracted " +
+                "from a 3D segmentation, their principal axes are computed, and the deviation " +
+                "angle from the global preferred direction is classified against user-defined " +
+                "threshold bins. Outputs include per-fiber CSV tables, summary metrics, and " +
+                "publication-quality histograms.\n\n" +
+                "GitHub / DOI:  https://github.com/placeholder/rogue-fiber-classifier\n\n" +
+                "Citation:  Kumar R. et al. (2026) — placeholder DOI"
         );
 
         JScrollPane scrollBody = new JScrollPane(body);
@@ -68,6 +71,7 @@ public class AboutDialog extends JDialog {
         scrollBody.setPreferredSize(new Dimension(440, 240));
         content.add(scrollBody, BorderLayout.CENTER);
 
+        // Close button
         JButton btnClose = new JButton("Close");
         btnClose.addActionListener(e -> dispose());
         JPanel btnRow = new JPanel(new FlowLayout(FlowLayout.RIGHT));
