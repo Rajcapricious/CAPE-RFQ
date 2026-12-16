@@ -31,7 +31,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: CAPE-RFQ-plugin
-          path: plugin/target/CAPE-RFQ_-*.jar
+          path: plugin/target/CAPE-RFQ-*.jar
           if-no-files-found: error
 
   python:
