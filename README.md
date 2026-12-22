@@ -18,7 +18,7 @@ Counterfactual Axial Projection Energy–Rogue Fiber Quantification (CAPE-RFQ) i
 2. Follow [installation instructions](docs/installation.md) to install the Python runtime dependencies.
 3. Copy `plugin/dist/CAPE-RFQ-1.0.0.jar` into Fiji's `plugins` folder and restart Fiji.
 4. Open **Plugins > CAPE-RFQ: Fiber Architecture Quantification**. Select the Python 3.12 executable, instance-label map, voxel spacing, reference mode and output folder.
-5. Follow the [user guide](docs/user_guide.md) and [parameter reference](docs/parameters.md).
+5. Follow the [software application guide (PDF)](docs/Software_application_guide.pdf), [user guide](docs/user_guide.md), and [parameter reference](docs/parameters.md).
 
 The distribution contains an installable Fiji/ImageJ plugin with compiled computational routines, user documentation and representative datasets. Development source files and build instructions are not included.
 
