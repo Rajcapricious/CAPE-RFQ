@@ -28,6 +28,8 @@ Provide a three-dimensional integer instance-label map in ZYX order, with backgr
 
 ## Examples and validation
 
+See the [manuscript supplementary material (PDF)](docs/CAPE-RFQ-Supplementary-material.pdf).
+
 - `examples/example_instance_map.tif`: compact example; settings are provided in `examples/example_parameters.json`.
 - `examples/expected_outputs/`: representative output files and summary for the compact example. Use the provided reference summary as a reproducibility check.
 - `examples/synthetic_validation/`: synthetic datasets A (controlled orientation), B (cross-sectional robustness), and C (curved and kinked fibers), with ground-truth CSV files and metadata.
