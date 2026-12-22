@@ -1,0 +1,45 @@
+dataset,fiber_id,case,geometry_type,cross_section,true_angle_deg_to_Z,curvature_amplitude_vox,expected_behavior,voxel_count
+C_curved_kinked_rogue_severity,1,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,2,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3168
+C_curved_kinked_rogue_severity,3,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3256
+C_curved_kinked_rogue_severity,4,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,5,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3520
+C_curved_kinked_rogue_severity,6,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,7,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3256
+C_curved_kinked_rogue_severity,8,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,9,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3344
+C_curved_kinked_rogue_severity,10,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,11,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,12,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3344
+C_curved_kinked_rogue_severity,13,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,14,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3256
+C_curved_kinked_rogue_severity,15,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,16,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,17,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,18,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3520
+C_curved_kinked_rogue_severity,19,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3256
+C_curved_kinked_rogue_severity,20,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3520
+C_curved_kinked_rogue_severity,21,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,22,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3432
+C_curved_kinked_rogue_severity,23,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3168
+C_curved_kinked_rogue_severity,24,straight_aligned_reference,straight,solid circular,0,0,aligned baseline,3520
+C_curved_kinked_rogue_severity,25,mild_curved_Z_axis,curved,solid circular,curved_global_axis_Z,6,mild local deviation,3655
+C_curved_kinked_rogue_severity,26,mild_curved_Z_axis,curved,solid circular,curved_global_axis_Z,6,mild local deviation,3787
+C_curved_kinked_rogue_severity,27,mild_curved_Z_axis,curved,solid circular,curved_global_axis_Z,6,mild local deviation,3827
+C_curved_kinked_rogue_severity,28,mild_curved_Z_axis,curved,solid circular,curved_global_axis_Z,6,mild local deviation,3790
+C_curved_kinked_rogue_severity,29,moderate_curved_Z_axis,curved,solid circular,curved_global_axis_Z,13,moderate local rogue,4089
+C_curved_kinked_rogue_severity,30,moderate_curved_Z_axis,curved,solid circular,curved_global_axis_Z,13,moderate local rogue,4105
+C_curved_kinked_rogue_severity,31,moderate_curved_Z_axis,curved,solid circular,curved_global_axis_Z,13,moderate local rogue,3827
+C_curved_kinked_rogue_severity,32,moderate_curved_Z_axis,curved,solid circular,curved_global_axis_Z,13,moderate local rogue,4064
+C_curved_kinked_rogue_severity,33,strong_curved_Z_axis,curved,solid circular,curved_global_axis_Z,22,strong local rogue,4674
+C_curved_kinked_rogue_severity,34,strong_curved_Z_axis,curved,solid circular,curved_global_axis_Z,22,strong local rogue,4598
+C_curved_kinked_rogue_severity,35,strong_curved_Z_axis,curved,solid circular,curved_global_axis_Z,22,strong local rogue,4667
+C_curved_kinked_rogue_severity,36,strong_curved_Z_axis,curved,solid circular,curved_global_axis_Z,22,strong local rogue,4648
+C_curved_kinked_rogue_severity,37,kink_20deg,kinked,solid circular,piecewise_0_to_20,,kink severity should increase with kink angle,3141
+C_curved_kinked_rogue_severity,38,kink_20deg,kinked,solid circular,piecewise_0_to_20,,kink severity should increase with kink angle,3285
+C_curved_kinked_rogue_severity,39,kink_20deg,kinked,solid circular,piecewise_0_to_20,,kink severity should increase with kink angle,3197
+C_curved_kinked_rogue_severity,40,kink_35deg,kinked,solid circular,piecewise_0_to_35,,kink severity should increase with kink angle,3208
+C_curved_kinked_rogue_severity,41,kink_35deg,kinked,solid circular,piecewise_0_to_35,,kink severity should increase with kink angle,3133
+C_curved_kinked_rogue_severity,42,kink_35deg,kinked,solid circular,piecewise_0_to_35,,kink severity should increase with kink angle,3289
+C_curved_kinked_rogue_severity,43,kink_50deg,kinked,solid circular,piecewise_0_to_50,,kink severity should increase with kink angle,3118
+C_curved_kinked_rogue_severity,44,kink_50deg,kinked,solid circular,piecewise_0_to_50,,kink severity should increase with kink angle,3230

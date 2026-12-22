@@ -1,0 +1,59 @@
+dataset,fiber_id,case,geometry_type,cross_section,true_angle_deg_to_Z,expected_behavior,voxel_count,direction_Z,direction_Y,direction_X
+B_cross_section_robustness,1,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2812,1.0,0.0,0.0
+B_cross_section_robustness,2,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2965,1.0,0.0,0.0
+B_cross_section_robustness,3,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2737,1.0,0.0,0.0
+B_cross_section_robustness,4,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2964,1.0,0.0,0.0
+B_cross_section_robustness,5,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,3040,1.0,0.0,0.0
+B_cross_section_robustness,6,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2812,1.0,0.0,0.0
+B_cross_section_robustness,7,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2965,1.0,0.0,0.0
+B_cross_section_robustness,8,solid_circular_0deg,straight,solid circular,0,cross-section should not create false rogue,2813,1.0,0.0,0.0
+B_cross_section_robustness,9,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11552,1.0,0.0,0.0
+B_cross_section_robustness,10,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11628,1.0,0.0,0.0
+B_cross_section_robustness,11,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11628,1.0,0.0,0.0
+B_cross_section_robustness,12,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11704,1.0,0.0,0.0
+B_cross_section_robustness,13,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11324,1.0,0.0,0.0
+B_cross_section_robustness,14,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11780,1.0,0.0,0.0
+B_cross_section_robustness,15,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11781,1.0,0.0,0.0
+B_cross_section_robustness,16,large_solid_circular_0deg,straight,large solid circular,0,cross-section should not create false rogue,11856,1.0,0.0,0.0
+B_cross_section_robustness,17,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5776,1.0,0.0,0.0
+B_cross_section_robustness,18,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5852,1.0,0.0,0.0
+B_cross_section_robustness,19,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5625,1.0,0.0,0.0
+B_cross_section_robustness,20,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5776,1.0,0.0,0.0
+B_cross_section_robustness,21,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5701,1.0,0.0,0.0
+B_cross_section_robustness,22,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5701,1.0,0.0,0.0
+B_cross_section_robustness,23,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5778,1.0,0.0,0.0
+B_cross_section_robustness,24,hollow_lumen_0deg,straight,hollow circular lumen,0,cross-section should not create false rogue,5550,1.0,0.0,0.0
+B_cross_section_robustness,25,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4790,1.0,0.0,0.0
+B_cross_section_robustness,26,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4484,1.0,0.0,0.0
+B_cross_section_robustness,27,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4561,1.0,0.0,0.0
+B_cross_section_robustness,28,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4636,1.0,0.0,0.0
+B_cross_section_robustness,29,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4713,1.0,0.0,0.0
+B_cross_section_robustness,30,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4713,1.0,0.0,0.0
+B_cross_section_robustness,31,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4865,1.0,0.0,0.0
+B_cross_section_robustness,32,elliptical_0deg,straight,elliptical,0,cross-section should not create false rogue,4789,1.0,0.0,0.0
+B_cross_section_robustness,33,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4029,1.0,0.0,0.0
+B_cross_section_robustness,34,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4105,1.0,0.0,0.0
+B_cross_section_robustness,35,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4560,1.0,0.0,0.0
+B_cross_section_robustness,36,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4561,1.0,0.0,0.0
+B_cross_section_robustness,37,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4561,1.0,0.0,0.0
+B_cross_section_robustness,38,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4560,1.0,0.0,0.0
+B_cross_section_robustness,39,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4561,1.0,0.0,0.0
+B_cross_section_robustness,40,hollow_elliptical_0deg,straight,hollow elliptical lumen,0,cross-section should not create false rogue,4105,1.0,0.0,0.0
+B_cross_section_robustness,41,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2920,0.9659258262890683,-0.2567045919870067,0.03301591374723841
+B_cross_section_robustness,42,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2909,0.9659258262890683,-0.008181605434802388,0.2586896972055321
+B_cross_section_robustness,43,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2928,0.9659258262890683,0.25459445266263786,-0.04657212450804131
+B_cross_section_robustness,44,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2929,0.9659258262890683,0.25635984380267335,0.03559394040071421
+B_cross_section_robustness,45,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2918,0.9659258262890683,0.08409798218373929,0.24477505489817408
+B_cross_section_robustness,46,solid_circular_15deg,straight,solid circular,15,same angle despite cross-section difference,2931,0.9659258262890683,-0.14741374269844928,-0.212735720017622
+B_cross_section_robustness,47,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5756,0.9659258262890683,0.22941159264374872,0.11982328349882318
+B_cross_section_robustness,48,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5754,0.9659258262890683,0.2207308908683742,0.135148703006113
+B_cross_section_robustness,49,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5768,0.9659258262890683,0.10500617378137278,0.23656077776245327
+B_cross_section_robustness,50,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5752,0.9659258262890683,-0.23668694569521248,0.10472147747836737
+B_cross_section_robustness,51,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5765,0.9659258262890683,-0.212254808516426,-0.14810534888867447
+B_cross_section_robustness,52,hollow_lumen_15deg,straight,hollow circular lumen,15,same angle despite cross-section difference,5767,0.9659258262890683,-0.05251092762634654,-0.25343618642096327
+B_cross_section_robustness,53,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4683,0.9659258262890683,0.12211633842626896,0.2281992506498249
+B_cross_section_robustness,54,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4677,0.9659258262890683,0.20894075846557988,-0.15274507376543725
+B_cross_section_robustness,55,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4673,0.9659258262890683,-0.2581559772920799,-0.01851457523552156
+B_cross_section_robustness,56,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4681,0.9659258262890683,-0.08922641818505474,-0.24295255587387096
+B_cross_section_robustness,57,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4690,0.9659258262890683,-0.2540251232180847,0.0495836150539427
+B_cross_section_robustness,58,elliptical_15deg,straight,elliptical,15,same angle despite cross-section difference,4682,0.9659258262890683,-0.2563690191716588,0.03552779358111525

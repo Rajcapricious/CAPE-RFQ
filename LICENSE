@@ -1,0 +1,74 @@
+CAPE–RFQ SOFTWARE
+NON-COMMERCIAL RESEARCH AND EDUCATIONAL USE LICENSE
+
+Copyright (c) 2026 Raj Kumar and contributors.
+All rights reserved, except as expressly granted below.
+
+1. Scope
+
+This license applies to the CAPE–RFQ Fiji/ImageJ plugin distributed in
+executable or compiled form under this license (the "Software").
+It does not grant access to or a license for undistributed source code.
+
+2. Permitted use
+
+Subject to these terms, the rights holder grants the recipient a
+royalty-free, non-exclusive, non-transferable license to download,
+install, and run the Software for non-commercial academic research,
+education, and independent scientific validation.
+
+Recipients may publish, present, and share their own scientific
+results generated using the Software, including figures, statistical
+analyses, and derived data, subject to any applicable rights in their
+input data. Appropriate acknowledgment and citation of the associated
+CAPE–RFQ publication and software release are requested.
+
+3. Restrictions
+
+Except as separately authorized in writing by the rights holder or
+permitted by applicable law, recipients may not:
+
+(a) redistribute, sublicense, sell, rent, or otherwise provide copies
+    of the Software to third parties;
+(b) use the Software for commercial purposes, including paid services
+    or commercial product development;
+(c) modify, decompile, disassemble, reverse engineer, or attempt to
+    reconstruct the underlying source code or create derivative
+    software from the distributed implementation; or
+(d) remove or obscure copyright, attribution, or licensing notices.
+
+Recipients may share the official distribution link so that other
+researchers can obtain the Software directly.
+
+Nothing in this license prevents independent implementation of
+scientific methods described in publicly available publications,
+subject to applicable intellectual property rights.
+
+4. Ownership and third-party materials
+
+No ownership rights in the Software or undistributed source code
+are transferred. All rights not expressly granted remain reserved
+by the applicable rights holder(s). Third-party dependencies and
+materials retain their respective licenses. Example datasets and
+documentation may be subject to separate terms.
+
+This license does not purport to revoke rights lawfully granted under
+licenses applicable to earlier releases.
+
+5. Warranty and liability
+
+The Software is provided "AS IS," without warranty of any kind,
+express or implied, including warranties of merchantability,
+fitness for a particular purpose, accuracy, and non-infringement.
+To the extent permitted by applicable law, the rights holder(s)
+and contributors shall not be liable for damages arising from
+the use of, or inability to use, the Software.
+
+6. Permissions and contact
+
+For commercial use, redistribution, source-code access, or other
+permissions beyond this license, contact the authorized institutional
+licensing representative. Scientific and technical inquiries may be
+directed to the CAPE–RFQ corresponding author.
+
+Contact: Raj Kumar (rkumar3@clemson.edu), corresponding author, for routing requests to the authorized rights holder or institutional representative.
